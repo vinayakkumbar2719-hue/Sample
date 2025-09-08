@@ -29,7 +29,6 @@ def skip_login(driver):
             driver.add_cookie(cookie)
         except Exception as e:
             ...
-            # print(f"Failed to add cookie: {cookie['name']} -> {e}")
 
     # Short delay to ensure cookies are set
     time.sleep(1)
