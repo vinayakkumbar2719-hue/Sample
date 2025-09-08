@@ -6,7 +6,7 @@ import openpyxl
 
 def get_logger(folder, pagename, name: str = "automation_logger", log_level=logging.DEBUG) -> logging.Logger:
     # Set base log folder path
-    log_folder_path = os.path.join("..", "logs", folder)
+    log_folder_path = os.path.join("..", pagename, folder)
 
     # Ensure the folder exists
     if not os.path.exists(log_folder_path):
@@ -46,7 +46,7 @@ def get_current_testcase_name():
 
 
 def read_excel():
-    filepath = '../Testdata/testdata.xlsx'
+    filepath = './Testdata/testdata.xlsx'
     workbook = openpyxl.load_workbook(filepath)
     sheet = workbook.active
     return sheet
