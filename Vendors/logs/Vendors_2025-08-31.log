@@ -1,0 +1,11 @@
+2025-08-31 20:56:44,504 - INFO - Verifying whether user is logged in
+2025-08-31 20:56:44,508 - INFO - User is logged in successfully
+2025-08-31 20:56:47,879 - INFO - Clicking on vendors
+2025-08-31 20:56:47,940 - INFO - clicked on vendors
+2025-08-31 20:56:51,148 - INFO - Clicking on add vendor button
+2025-08-31 20:56:51,197 - INFO - Clicked on Add vendor button
+2025-08-31 20:56:54,435 - INFO - Entering vendor name
+2025-08-31 20:56:54,544 - INFO - Entered vendor name
+2025-08-31 20:56:57,549 - INFO - Entering vendor id
+2025-08-31 20:56:57,604 - INFO - Entered vendor id
+2025-08-31 20:56:59,609 - INFO - test_login Logged in successfully
